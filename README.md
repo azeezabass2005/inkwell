@@ -22,6 +22,17 @@ npm run build
 npm run preview # serves the built app from dist/
 ```
 
+## Offline / PWA
+
+The app is a PWA. When deployed (any static host: Vercel, Netlify, GitHub
+Pages, ...), the first visit installs a service worker that precaches the
+entire app — after that it loads with no internet, and Chrome/Edge offer
+**Install app** so it runs in its own window like a desktop app. New deploys
+are picked up automatically on the next online visit.
+
+Note for subpath hosting (e.g. GitHub Pages at `/repo-name/`): set
+`base: '/repo-name/'` in `vite.config.js` and rebuild.
+
 ## Workflow
 
 1. On the home page, press **Copy AI prompt**.

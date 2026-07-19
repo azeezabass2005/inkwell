@@ -1,0 +1,39 @@
+{
+  "title": "Cell Biology - Membranes",
+  "code": "BIO 201",
+  "description": "Structure and transport functions of the cell membrane",
+  "lessons": [
+    {
+      "title": "Membrane structure",
+      "drills": [
+        {
+          "text": "The cell membrane is a phospholipid bilayer with embedded proteins.",
+          "note": "The fluid mosaic model, proposed by Singer and Nicolson in 1972, describes proteins floating in a fluid lipid bilayer."
+        },
+        {
+          "text": "Phospholipids have a hydrophilic head and two hydrophobic tails.",
+          "note": "Heads face the watery inside and outside of the cell; tails point inward, away from water."
+        },
+        {
+          "text": "Cholesterol molecules in the bilayer regulate membrane fluidity."
+        }
+      ]
+    },
+    {
+      "title": "Transport across the membrane",
+      "drills": [
+        {
+          "text": "Passive transport moves molecules down their concentration gradient without energy.",
+          "note": "Includes simple diffusion, facilitated diffusion, and osmosis."
+        },
+        {
+          "text": "Active transport uses ATP to move molecules against their concentration gradient.",
+          "note": "The sodium-potassium pump moves 3 Na+ out and 2 K+ in per ATP, a classic exam question."
+        },
+        {
+          "text": "Osmosis is the diffusion of water across a selectively permeable membrane."
+        }
+      ]
+    }
+  ]
+}
